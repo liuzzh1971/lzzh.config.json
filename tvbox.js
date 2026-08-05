@@ -1,6 +1,5 @@
 {
-  "spider": "https://jinenge.us.kg/app/tvbox/lib/jinenge.jar;md5;1d7a5147033044a81f91d5f4a510f9ed",
-  "wallpaper": "https://jinenge.us.kg/wallpaper/",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/jinenge.jar;md5;1d7a5147033044a81f91d5f4a510f9ed",
   "sites": [
     {
       "key": "点我切源",
@@ -370,7 +369,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://jinenge.us.kg/app/tvbox/lib/5af5fbe12a88b7c45aa1c21e6551826c.txt"
+        "json": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/5af5fbe12a88b7c45aa1c21e6551826c.txt"
       }
     },
     {
@@ -403,8 +402,8 @@
       "key": "虎牙js",
       "name": "🐯虎牙┃直播",
       "type": 3,
-      "api": "https://jinenge.us.kg/app/tvbox/lib/drpy2.min.js",
-      "ext": "https://jinenge.us.kg/app/tvbox/lib/虎牙.js",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/drpy2.min.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/huya.js",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -419,8 +418,8 @@
       "key": "斗鱼js",
       "name": "🐟斗鱼┃直播",
       "type": 3,
-      "api": "https://jinenge.us.kg/app/tvbox/lib/drpy2.min.js",
-      "ext": "https://jinenge.us.kg/app/tvbox/lib/斗鱼直播.js",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/drpy2.min.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/douyu.js",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -444,7 +443,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://jinenge.us.kg/app/tvbox/lib/0075389dca9afadd4614e9713765ff17.txt"
+        "json": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/0075389dca9afadd4614e9713765ff17.txt"
       }
     },
     {
@@ -460,15 +459,15 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://jinenge.us.kg/app/tvbox/lib/6496356286589c68f52c2f99c0c674c7.txt"
+        "json": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/6496356286589c68f52c2f99c0c674c7.txt"
       }
     },
     {
       "key": "dr_兔小贝",
       "name": "📚儿童┃启蒙",
       "type": 3,
-      "api": "https://jinenge.us.kg/app/tvbox/lib/drpy2.min.js",
-      "ext": "https://jinenge.us.kg/app/tvbox/lib/兔小贝.js",
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/drpy2.min.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/tuxiaobei.js",
       "style": {
         "type": "rect",
         "ratio": 1.597
@@ -490,7 +489,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://jinenge.us.kg/app/tvbox/lib/89370c8ddf36b5e1beb4d71adb921bda.txt"
+        "json": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/89370c8ddf36b5e1beb4d71adb921bda.txt"
       }
     },
     {
@@ -506,7 +505,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://jinenge.us.kg/app/tvbox/lib/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
+        "json": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
       }
     },
     {
@@ -522,7 +521,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://jinenge.us.kg/app/tvbox/lib/8f55d520f8d70056695740ef151744a7.txt"
+        "json": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/8f55d520f8d70056695740ef151744a7.txt"
       }
     }
   ],
@@ -550,7 +549,7 @@
     {
       "name": "develop202",
       "type": 0,
-      "url": "https://jinenge.us.kg/app/tvbox/lib/interface.txt",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/interface.txt",
       "playerType": 2,
       "epg": "http://diyp5.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
@@ -558,19 +557,19 @@
     {
       "name": "Kimentanm",
       "type": 0,
-      "url": "https://jinenge.us.kg/app/tvbox/lib/iptv.m3u",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/iptv.m3u",
       "playerType": 2
     },
     {
       "name": "范明明（需开启V6网络）",
       "type": 0,
-      "url": "https://jinenge.us.kg/app/tvbox/lib/3d75a78a0fc7ede372c03598d6d10367.m3u",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/3d75a78a0fc7ede372c03598d6d10367.m3u",
       "playerType": 2
     },
     {
       "name": "虎牙一起看",
       "type": 0,
-      "url": "https://jinenge.us.kg/app/tvbox/lib/huyayqk.m3u",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/huyayqk.m3u",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -578,7 +577,7 @@
     {
       "name": "斗鱼一起看",
       "type": 0,
-      "url": "https://jinenge.us.kg/app/tvbox/lib/douyuyqk.m3u",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/douyuyqk.m3u",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -586,7 +585,7 @@
     {
       "name": "B站直播",
       "type": 0,
-      "url": "https://jinenge.us.kg/app/tvbox/lib/bililive.m3u",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/bililive.m3u",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
@@ -594,7 +593,7 @@
     {
       "name": "YY轮播",
       "type": 0,
-      "url": "https://jinenge.us.kg/app/tvbox/lib/yylunbo.m3u",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/liuzzh1971/lzzh.config.json/main/lib/yylunbo.m3u",
       "playerType": 2,
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
